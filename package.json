@@ -13,13 +13,13 @@
     "api-usage",
     "billing"
   ],
-  "homepage": "https://github.com/songtianlun/dsh-api-usage#readme",
+  "homepage": "https://github.com/songtianlun/dsh-deepseek-api-usage#readme",
   "bugs": {
-    "url": "https://github.com/songtianlun/dsh-api-usage/issues"
+    "url": "https://github.com/songtianlun/dsh-deepseek-api-usage/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/songtianlun/dsh-api-usage.git"
+    "url": "git+https://github.com/songtianlun/dsh-deepseek-api-usage.git"
   },
   "type": "module",
   "description": "DeepSeek official platform API usage and billing in DSH Settings (with an optional sidebar shortcut).",
