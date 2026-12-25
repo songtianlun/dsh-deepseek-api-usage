@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek API usage",
+    "description": "View official DeepSeek platform monthly token usage, billed cost, daily trend, and account balance under Settings → DeepSeek usage or via the deepseek_api_usage agent tool. You can optionally enable a left sidebar shortcut from the settings page (hidden by default). Full monthly usage and billing require a signed-in DeepSeek account; an API key alone shows official account balance only."
+  }
+}

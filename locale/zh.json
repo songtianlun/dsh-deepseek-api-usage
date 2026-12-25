@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek API 用量",
+    "description": "在“设置 → DeepSeek 用量”页面或通过 deepseek_api_usage 智能体工具查看 DeepSeek 官方平台的月度 Token 用量、计费金额、每日趋势和账户余额；可在设置页手动开启“在左侧边栏显示入口”（默认关闭）。完整月度用量与账单需要在“设置 → 账号”中登录 DeepSeek 账号；仅配置 API Key 时仅展示官方账户余额。"
+  }
+}

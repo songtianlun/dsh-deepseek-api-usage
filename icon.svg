@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="dsu-bar-grad" x1="8" y1="8" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE" />
+      <stop offset="1" stop-color="#4A65E8" />
+    </linearGradient>
+    <linearGradient id="dsu-accent-grad" x1="9" y1="9" x2="27" y2="19" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#45D9E7" />
+      <stop offset="1" stop-color="#67C7FE" />
+    </linearGradient>
+  </defs>
+  <rect x="8" y="19" width="4.5" height="9" rx="1.5" fill="url(#dsu-bar-grad)" fill-opacity="0.7" />
+  <rect x="15.75" y="14" width="4.5" height="14" rx="1.5" fill="url(#dsu-bar-grad)" fill-opacity="0.88" />
+  <rect x="23.5" y="9" width="4.5" height="19" rx="1.5" fill="url(#dsu-bar-grad)" />
+  <path d="M9.5 14.5L17.5 10.5L25.5 7.5" stroke="url(#dsu-accent-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="25.5" cy="7.5" r="2" fill="#45D9E7" />
+</svg>

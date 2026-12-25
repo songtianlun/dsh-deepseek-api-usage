@@ -1,0 +1,3 @@
+- insert:
+    - id: deepseek-api-usage
+      name: '@local/deepseek-api-usage'
