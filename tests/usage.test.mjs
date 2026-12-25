@@ -430,7 +430,7 @@ describe('apply & client module contract', () => {
       },
     }
     vm.runInNewContext(source, sandbox)
-    assert.equal(loaded.id, '@local/deepseek-api-usage')
+    assert.equal(loaded.id, 'dsh-deepseek-api-usage')
 
     const fakeReact = {
       Fragment: Symbol('Fragment'),

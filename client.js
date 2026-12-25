@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/deepseek-api-usage',
+  id: 'dsh-deepseek-api-usage',
   factory(require) {
     const React = require('react')
     const h = React.createElement

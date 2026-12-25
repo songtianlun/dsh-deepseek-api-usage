@@ -1,8 +1,22 @@
 {
-  "name": "@local/deepseek-api-usage",
+  "name": "dsh-deepseek-api-usage",
   "version": "1.1.0",
-  "private": true,
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek",
+    "deepseek-harness",
+    "dsh-plugin",
+    "api-usage",
+    "billing"
+  ],
+  "homepage": "https://github.com/songtianlun/dsh-api-usage#readme",
+  "bugs": {
+    "url": "https://github.com/songtianlun/dsh-api-usage/issues"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/songtianlun/dsh-api-usage.git"

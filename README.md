@@ -45,7 +45,13 @@
 
 ## 安装方式
 
-### 方式一：直接从 GitHub 安装（推荐）
+### 方式一：从 npmjs 安装（推荐）
+
+```bash
+dsh plugin --profile web add dsh-deepseek-api-usage
+```
+
+### 方式二：直接从 GitHub 安装
 
 ```bash
 dsh plugin --profile web add github:songtianlun/dsh-api-usage
@@ -53,14 +59,26 @@ dsh plugin --profile web add github:songtianlun/dsh-api-usage
 
 > 如需安装到其他 profile（如 `desktop`），将 `--profile web` 替换为对应名称即可。安装完成后重启 DSH 服务并刷新浏览器即可生效。
 
-### 方式二：本地克隆并打包安装
+### 方式三：本地克隆并打包安装
 
 ```bash
 git clone git@github.com:songtianlun/dsh-api-usage.git
 cd dsh-api-usage
 npm pack
-dsh plugin --profile web add "$(pwd)/local-deepseek-api-usage-1.1.0.tgz"
+dsh plugin --profile web add "$(pwd)/dsh-deepseek-api-usage-1.1.0.tgz"
 ```
+
+---
+
+## 发布到 npmjs
+
+仓库已内置 [`.github/workflows/publish.yml`](.github/workflows/publish.yml)，发布前会自动执行 `npm test`：
+
+1. **方式 A（npm Trusted Publishing，推荐无密钥）**：在 npmjs.org 为 `dsh-deepseek-api-usage` 绑定 GitHub 仓库 `songtianlun/dsh-api-usage` 与工作流 `publish.yml`。
+2. **方式 B（`NPM_TOKEN` Secret）**：在 GitHub 仓库 `Settings → Secrets and variables → Actions` 中添加 `NPM_TOKEN`（需具备发布权限的 Granular Access Token）。
+3. **触发发布**：
+   - 在 GitHub 仓库 **Actions → Publish to npm → Run workflow** 手动触发（支持先勾选 `dry_run` 预检）；或
+   - 推送与 `package.json` 版本一致的标签，例如：`git tag v1.1.0 && git push origin v1.1.0`。
 
 ---
 
