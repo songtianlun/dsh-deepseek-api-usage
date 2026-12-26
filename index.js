@@ -3,7 +3,7 @@
 const CHANNEL = '/deepseek-api-usage'
 const TOOL_NAME = 'deepseek_api_usage'
 const ERROR_PREFIX = 'deepseek-api-usage/'
-const PLUGIN_VERSION = '1.1.0'
+const PLUGIN_VERSION = '1.1.1'
 const REQUEST_TIMEOUT_MS = 20_000
 const RESPONSE_LIMIT = 5_000_000
 

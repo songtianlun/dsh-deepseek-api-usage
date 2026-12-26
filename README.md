@@ -65,7 +65,7 @@ dsh plugin --profile web add github:songtianlun/dsh-deepseek-api-usage
 git clone git@github.com:songtianlun/dsh-deepseek-api-usage.git
 cd dsh-deepseek-api-usage
 npm pack
-dsh plugin --profile web add "$(pwd)/dsh-deepseek-api-usage-1.1.0.tgz"
+dsh plugin --profile web add "$(pwd)/dsh-deepseek-api-usage-1.1.1.tgz"
 ```
 
 ---
@@ -78,7 +78,7 @@ dsh plugin --profile web add "$(pwd)/dsh-deepseek-api-usage-1.1.0.tgz"
 2. **方式 B（`NPM_TOKEN` Secret）**：在 GitHub 仓库 `Settings → Secrets and variables → Actions` 中添加 `NPM_TOKEN`（需具备发布权限的 Granular Access Token）。
 3. **触发发布**：
    - 在 GitHub 仓库 **Actions → Publish to npm → Run workflow** 手动触发（支持先勾选 `dry_run` 预检）；或
-   - 推送与 `package.json` 版本一致的标签，例如：`git tag v1.1.0 && git push origin v1.1.0`。
+   - 推送与 `package.json` 版本一致的标签，例如：`git tag v1.1.1 && git push origin v1.1.1`。
 
 ---
 
